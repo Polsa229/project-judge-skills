@@ -82,14 +82,22 @@ Ou avec la CLI skills :
 npx skills add Polsa229/project-judge-skills
 ```
 
-Ou comme plugin Claude Code :
+Ou comme plugin Claude Code (recommandé, car il se met à jour) :
 
 ```
 /plugin marketplace add Polsa229/project-judge-skills
 /plugin install project-judge@project-judge-skills
 ```
 
-Installé comme plugin, il s'appelle `/project-judge:project-judge`.
+Redémarre ensuite Claude Code. Installé comme plugin, le skill s'appelle
+`/project-judge:project-judge`. Pour récupérer une nouvelle version :
+
+```
+/plugin marketplace update project-judge-skills
+```
+
+Choisis une seule méthode. Si le skill est à la fois copié dans `~/.claude/skills/` et installé
+comme plugin, il apparaît deux fois.
 
 ## Utilisation
 
@@ -133,6 +141,14 @@ python3 -m unittest discover -s tests
 ```
 
 ## Désinstallation
+
+Installé comme plugin :
+
+```
+/plugin uninstall project-judge@project-judge-skills
+```
+
+Installé par copie :
 
 ```bash
 rm -rf ~/.claude/skills/project-judge
