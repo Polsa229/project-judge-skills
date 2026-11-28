@@ -1,3 +1,4 @@
 .project-judge/
 __pycache__/
 .DS_Store
+.claude/
