@@ -1,0 +1,22 @@
+{
+  "name": "project-judge",
+  "description": "Un comité de 16 experts Claude (tech, produit, juridique, marketing, et un haineux) juge ton projet ou ton SaaS et rend GO, NO-GO ou GO SOUS CONDITIONS, avec les blocages P0 et la checklist avant lancement.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Polsa229",
+    "url": "https://github.com/Polsa229"
+  },
+  "homepage": "https://github.com/Polsa229/project-judge-skills",
+  "repository": "https://github.com/Polsa229/project-judge-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "subagents",
+    "multi-agent",
+    "code-review",
+    "architecture-review",
+    "saas",
+    "go-no-go",
+    "decision-making"
+  ]
+}

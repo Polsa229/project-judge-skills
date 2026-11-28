@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "project-judge-skills",
+  "description": "Le skill project-judge pour Claude Code",
+  "owner": {
+    "name": "Polsa229"
+  },
+  "plugins": [
+    {
+      "name": "project-judge",
+      "description": "Un comité d'experts Claude juge ton projet tech ou ton SaaS : Red Team contre Blue Team, 16 experts qui votent seuls, puis un verdict GO / NO-GO / GO SOUS CONDITIONS avec les blocages P0 et la checklist.",
+      "source": "./",
+      "category": "productivity",
+      "author": {
+        "name": "Polsa229",
+        "url": "https://github.com/Polsa229"
+      },
+      "homepage": "https://github.com/Polsa229/project-judge-skills"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si tu cites ou montres ce skill, merci de le créditer comme ci-dessous."
+type: software
+title: "project-judge : un comité d'experts Claude rend GO / NO-GO sur ton projet"
+abstract: "Un skill Claude Code gratuit qui soumet un projet tech ou un SaaS à un comité de sous-agents Claude : une Red Team, une Blue Team, jusqu'à 20 experts qui votent seuls (tech, produit, juridique, marketing, détracteur) et un président qui écrit les blocages P0 et la checklist avant lancement."
+authors:
+  - alias: Polsa229
+    website: "https://github.com/Polsa229"
+repository-code: "https://github.com/Polsa229/project-judge-skills"
+url: "https://github.com/Polsa229/project-judge-skills"
+license: MIT
+version: "1.0.0"
+keywords:
+  - claude-code
+  - claude-skills
+  - subagents
+  - multi-agent
+  - code-review
+  - go-no-go
+  - decision-making
